@@ -1,5 +1,5 @@
 Welcome to the avr ATTiny10 wiki!
-avr
+avr ATTiny10 (programmed with USBASP v 2.0, avrdude running on Linux Mint)
 
 It is very simple project (blinking led) with ATMEL/CHIP AVR ATTiny10 (6 pin, very small). This project has basically 2 files - main.c, main.h the main.h contains some defined helpers (to set 0 or 1 on selected port, to setup ports) Project uses atmel util/delay.h library Microcontroller runs on 1MHz internal (default) clock. Led is connected to PB2 port.
 
@@ -11,7 +11,8 @@ After connecting everything (as on the page from second link) i used command (in
 
 My makefile is done manually so it is very simple and easy. All uses avr-gcc compiler and avrdude loader.
 
-Few photos attached as a proof. I'm aware how badly it looks, but it works and it was assembled in 20 minutes (It felt like ages anyway).
+Few photos attached as a proof. I'm aware how badly it looks, but it works and it was assembled in 20 minutes (It felt like ages anyway). The board was cut (not etched, designed, simply cut using electric drill, by hand, no magnifiers, so it looks how it looks - I needed proof).
+
 
 ![](https://github.com/NotExperiencedDev/avr/blob/master/docs/WP_20161212_20_57_55_Pro.jpg)
 
