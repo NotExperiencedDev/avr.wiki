@@ -14,3 +14,5 @@ My makefile is done manually so it is very simple and easy. All uses avr-gcc com
 Few photos attached as a proof. I'm aware how badly it looks, but it works and it was assembled in 20 minutes (It felt like ages anyway).
 
 ![](https://github.com/NotExperiencedDev/avr/blob/master/docs/WP_20161212_20_57_55_Pro.jpg)
+
+
