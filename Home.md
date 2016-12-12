@@ -19,6 +19,5 @@ Few photos attached as a proof. I'm aware how badly it looks, but it works and i
 
 ![](https://github.com/NotExperiencedDev/avr/blob/master/docs/WP_20161212_20_59_18_Pro.jpg)
 
-![](https://github.com/NotExperiencedDev/avr/blob/master/docs/WP_20161212_21_00_54_Pro.mp4)
 
 
